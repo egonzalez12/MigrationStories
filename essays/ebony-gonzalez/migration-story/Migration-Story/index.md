@@ -21,9 +21,9 @@ summary: "My family migration story, as told through my mother."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/my image.jpg
-lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
+lead-image: Ebony's Butterfly Picture
+lead-image-alt: "Picture of a butterfly watching the river flow."
+lead-image-caption: "Picture of a butterfly sitting on a branch near the rio grande, Albuquerque New Mexico, 2026, photo taken by Ebony Gonzalez."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
