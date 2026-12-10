@@ -107,7 +107,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
  {% include essay/figure.html
   image="images/Ebony's Butterfly Picture copy.jpg"
   alt="images/Ebony's Butterfly Picture copy.jpg"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  caption="Picture of a butterfly sitting on a branch near the rio grande, Albuquerque New Mexico, 2026, photo taken by Ebony Gonzalez."
 %}
 
  This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
