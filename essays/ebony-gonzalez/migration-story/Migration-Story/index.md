@@ -21,7 +21,7 @@ summary: "My family migration story, as told through my mother."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: Ebony's Butterfly Picture
+lead-image: Ebony's Butterfly Picture.jpg
 lead-image-alt: "Picture of a butterfly watching the river flow."
 lead-image-caption: "Picture of a butterfly sitting on a branch near the rio grande, Albuquerque New Mexico, 2026, photo taken by Ebony Gonzalez."
 
