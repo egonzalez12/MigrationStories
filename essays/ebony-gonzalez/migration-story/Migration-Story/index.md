@@ -23,7 +23,7 @@ summary: "My family migration story, as told through my mother."
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/Ebony's Spiral Image.jpg
 lead-image-alt: "Photo of a golden spiral."
-lead-image-caption: "Picture of a butterfly sitting on a branch near the rio grande, Albuquerque New Mexico, 2026, photo taken by Ebony Gonzalez."
+lead-image-caption: "Photo of patchwork spiral, Albuquerque New Mexico, 2026, photo taken by Ebony Gonzalez."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
