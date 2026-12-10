@@ -117,7 +117,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 {% include essay/figure.html
   image="images/Ebony's family shoes.jpg"
   alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  caption="Photo of a my families feet all together. Albuquerque, New Mexico, 2026. Photo taken by Ebony Gonzalez."
 %}
 
 This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
