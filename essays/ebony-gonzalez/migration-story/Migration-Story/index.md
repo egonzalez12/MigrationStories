@@ -106,7 +106,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 
  {% include essay/figure.html
   image="images/Ebony's Butterfly Picture copy.jpg"
-  alt="Placeholder for a photograph of an important object or place"
+  alt="images/Ebony's Butterfly Picture copy.jpg"
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
 
