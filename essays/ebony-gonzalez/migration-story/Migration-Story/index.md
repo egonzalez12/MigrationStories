@@ -122,4 +122,14 @@ Lyons, Oren. “A Democracy Based on Peace.” In Melissa K. Nelson, Ed. Origina
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Desmond, Matthew. “In order to understand the brutality of American capitalism, you have to
+start on the plantation.” New York Times Magazine, Aug 14, 2019
+
+Jojola , Ted. “Notes on Identity, Time, Space, and Place.” Essay. In American Indian Thought:
+Philosophical Essays. Black Well Publishing, 2004.
+
+Ramirez, Reyna. “Native Hubs: Culture, Community, and Belonging in Silicon Valley and
+Beyond.” Duke University Press, 2007.
+
+Sonia Nazario, “Enrique’s Journey” The Los Angeles Times. Sept 29-Oct 7, 2002.
+
