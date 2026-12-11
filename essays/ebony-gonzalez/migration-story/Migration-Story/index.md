@@ -114,7 +114,9 @@ This concluding section addresses your experience of doing this project. What di
 ### Primary sources
 
 Bulosan, Carlos. “Letter in Exile.” Poetry Foundation. April. 1942
+
 Deb, interviewed by Ebony Gonzalez. November 2nd, Albuquerque New Mexico.
+
 Lyons, Oren. “A Democracy Based on Peace.” In Melissa K. Nelson, Ed. Original Instructions. Indigenous Teachings for a Sustainable Future (Rochester VT: Bear  & Co, 2008), pp. 59-65
 
 
