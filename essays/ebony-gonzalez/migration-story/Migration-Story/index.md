@@ -53,9 +53,9 @@ From having the need to migrate for better economic opportunities, to taking a l
 
 ## Subheader 1
 
-At the time, my family experienced a push factor that motivated us to move to Albuquerque. The economy in the City of El Paso was tough. My mother worked a full time job to support our family of four, but it still wasn’t enough. We lived in poverty even on our own reservation, supposid sovereign land. However, being “wards” of the federal government, there wasn’t much our tribe could do to help us. (Canby, 2009) According to author Matthew Desmond “in the United States, the richest 1 percent of Americans own 40 percent of the country’s wealth, while a larger share of working-age people live in poverty than in any other nation.” (Desmond, 2019) My mother found a job in Albuquerque New Mexico that could provide better stability for our family of four.
+In the early 2000s, El Paso was a competitive town that paid very low wages.(Deb’s oral history) An exploitation of El Paso’s people. According to author Matthew Desmond “in the United States, the richest 1 percent of Americans own 40 percent of the country’s wealth, while a larger share of working-age people live in poverty than in any other nation.” (Desmond, 2019)
 
-So, we left in search of better opportunities and economic stability. The challenges we faced were moving to a different place and not knowing what to expect. This new city was foreign to us. We had a hard time getting used to the weather, and hard time missing our family who where still back in El Paso. (Debs oral history)Like Carlos Bulosan, wished for his loved ones to be with him, we longed for the warmth of our family too. (Bulosan, 1942, 13)
+We lived in poverty even on our own reservation, supposid sovereign land. However, being “wards” of the federal government, there wasn’t much our tribe could do to help us. (Canby, 2009) Tribal programs are always limited in the ways they can help their People.
 
 
 ## From The Reservation to a New City
