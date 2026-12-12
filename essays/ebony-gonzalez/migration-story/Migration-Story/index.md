@@ -76,7 +76,7 @@ And so, the ancestors had another clan journey in mind for us.
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+In this clip, my mother talks about her identity and the growth of my family's identity. I chose this part of our interveiw to show the recilinece and change my family had gone through.
 
 At the time, my family experienced a push factor that motivated us to move to Albuquerque. The economy in the City of El Paso was tough. My mother worked a full time job to support our family of four, but it still wasn’t enough.So my mother continued the hunt for jobs and found one in Albuquerque New Mexico that could provide better stability for our family of four.
 
