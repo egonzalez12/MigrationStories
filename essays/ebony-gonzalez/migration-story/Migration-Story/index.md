@@ -51,7 +51,7 @@ The spiral is a symbol of the journey each traditional clan would take with the 
 
 From having the need to migrate for better economic opportunities, to taking a leap of faith and finding growth, to helping the next generation find their footing, my family’s migration story reminds us of how similar we are to other migrant stories.
 
-## From the Reservation to a New City
+## Subheader 1
 
 At the time, my family experienced a push factor that motivated us to move to Albuquerque. The economy in the City of El Paso was tough. My mother worked a full time job to support our family of four, but it still wasn’t enough. We lived in poverty even on our own reservation, supposid sovereign land. However, being “wards” of the federal government, there wasn’t much our tribe could do to help us. (Canby, 2009) According to author Matthew Desmond “in the United States, the richest 1 percent of Americans own 40 percent of the country’s wealth, while a larger share of working-age people live in poverty than in any other nation.” (Desmond, 2019) My mother found a job in Albuquerque New Mexico that could provide better stability for our family of four.
 
