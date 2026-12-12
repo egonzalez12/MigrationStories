@@ -72,7 +72,7 @@ And so, the ancestors had another clan journey in mind for us.
 {% endcomment %}
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
+  file="audio/Ebony Gonzalez Interview_1.m4a"
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
