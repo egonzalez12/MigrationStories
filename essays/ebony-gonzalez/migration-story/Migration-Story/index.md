@@ -109,7 +109,9 @@ So, we left our home, our family, and our People in hopes of better opportunitie
   caption="Photo of my feet, the feet of my two younger siblings, and my mothers in a unity circle. It represents love. Albuquerque, New Mexico, 2026. Photo taken by Ebony Gonzalez."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+Liek in the story "Talk to me Milagros," I felt jealous of my cousins and other relatives who lived on the reservation. (Galang,1996) I felt that was the only way for me to be Indigenous. And for me and my siblings, we felt that was the only way to be connected to our culture. When it comes to identity and being Indigenous, it is almost like walking in two worlds, or having our feet "in two canoes," as Chief Lyons spoke of. (Chief Lyons, 2008)
+
+However, with my mothers teachings and her taking us kids back to our reservation and our People, we got to know who our People are. We got to be a part of our culture and be involved in our feast day's like she did. Everytime we would return from El Paso, to our home in Albuquerque, we found belonging in eachother. Our own family grown "Native Hub" as Reyna Ramierez would put it, a place where Native People come together to belong. (Ramierez, 2007) 
 
 
 ## Subheader 5: What this project taught me 
