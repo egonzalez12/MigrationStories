@@ -122,6 +122,8 @@ Lyons, Oren. “A Democracy Based on Peace.” In Melissa K. Nelson, Ed. Origina
 
 ### Secondary sources
 
+Canby, William C. American Indian law in a Nutshell. West, 2009.
+
 Desmond, Matthew. “In order to understand the brutality of American capitalism, you have to
 start on the plantation.” New York Times Magazine, Aug 14, 2019
 
