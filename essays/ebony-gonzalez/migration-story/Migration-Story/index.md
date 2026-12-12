@@ -73,7 +73,7 @@ And so, the ancestors had another clan journey in mind for us.
 
 {% include essay/audio.html
   file="audio/Ebony Gonzalez Interview_1.m4a"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  caption="My mother Deb is the one speaking. She is discussing her identity in her own view and explaining how the journey changed our family. Interviewed by Ebony Gonzalez, Albuquerque, November 2nd, 2026."
 %}
 
 In this clip, my mother talks about her identity and the growth of my family's identity. I chose this part of our interveiw to show the recilinece and change my family had gone through.
