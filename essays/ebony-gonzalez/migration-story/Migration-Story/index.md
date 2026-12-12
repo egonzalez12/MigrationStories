@@ -53,7 +53,9 @@ From having the need to migrate for better economic opportunities, to taking a l
 
 ## From the Reservation to a New City
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+At the time, my family experienced a push factor that motivated us to move to Albuquerque. The economy in the City of El Paso was tough. My mother worked a full time job to support our family of four, but it still wasn’t enough. We lived in poverty even on our own reservation, supposid sovereign land. However, being “wards” of the federal government, there wasn’t much our tribe could do to help us. (Canby, 2009) According to author Matthew Desmond “in the United States, the richest 1 percent of Americans own 40 percent of the country’s wealth, while a larger share of working-age people live in poverty than in any other nation.” (Desmond, 2019) My mother found a job in Albuquerque New Mexico that could provide better stability for our family of four.
+
+So, we left in search of better opportunities and economic stability. The challenges we faced were moving to a different place and not knowing what to expect. This new city was foreign to us. We had a hard time getting used to the weather, and hard time missing our family who where still back in El Paso. (Debs oral history)Like Carlos Bulosan, wished for his loved ones to be with him, we longed for the warmth of our family too. (Bulosan, 1942, 13)
 
 
 ## From The Reservation to a New City
