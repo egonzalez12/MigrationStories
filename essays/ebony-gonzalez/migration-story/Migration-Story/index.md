@@ -116,7 +116,9 @@ However, with my mothers teachings and her taking us kids back to our reservatio
 
 ## Subheader 5: What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+In sharing this story, I learned my mothers perspective of this story. At the time I was too young to remember anything that happened at that time. Upon reflection, my mother and I realized that I am the exact age my mother was when we moved up here to Albuquerque. It is pretty special to eplore and tell this story during this time. I get to find my own strength, growth, and resilience in her story. The next generations to come get to do the same. 
+
+This story has also led me to be curious more of other's stories too. As me and my family weren't and aren't the only family that has left our Peblo.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
