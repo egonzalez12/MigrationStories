@@ -85,7 +85,7 @@ So, we left our home, our family, and our People in hopes of better opportunitie
 
 
 
-## Subheader 3:  Meaningful object, song, food 
+## For Us, the Butterfly
 
  {% include essay/figure.html
   image="images/Ebony's Butterfly Picture copy.jpg"
