@@ -101,7 +101,7 @@ So, we left our home, our family, and our People in hopes of better opportunitie
 
  I followed my clan mothers guidance and strength, and it helped me to feel like I belonged.
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Identity and Belonging Together
 
 {% include essay/figure.html
   image="images/Ebony's family shoes.jpg"
