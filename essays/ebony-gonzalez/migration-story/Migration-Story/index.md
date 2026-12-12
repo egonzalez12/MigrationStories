@@ -109,7 +109,7 @@ So, we left our home, our family, and our People in hopes of better opportunitie
   caption="Photo of my feet, the feet of my two younger siblings, and my mothers in a unity circle. It represents love. Albuquerque, New Mexico, 2026. Photo taken by Ebony Gonzalez."
 %}
 
-Liek in the story "Talk to me Milagros," I felt jealous of my cousins and other relatives who lived on the reservation. (Galang,1996) I felt that was the only way for me to be Indigenous. And for me and my siblings, we felt that was the only way to be connected to our culture. When it comes to identity and being Indigenous, it is almost like walking in two worlds, or having our feet "in two canoes," as Chief Lyons spoke of. (Chief Lyons, 2008)
+Like in the story "Talk to me Milagros," I felt jealous of my cousins and other relatives who lived on the reservation. (Galang,1996) I felt that was the only way for me to be Indigenous. And for me and my siblings, we felt that was the only way to be connected to our culture. When it comes to identity and being Indigenous, it is almost like walking in two worlds, or having our feet "in two canoes," as Chief Lyons spoke of. (Chief Lyons, 2008)
 
 However, with my mothers teachings and her taking us kids back to our reservation and our People, we got to know who our People are. We got to be a part of our culture and be involved in our feast day's like she did. Everytime we would return from El Paso, to our home in Albuquerque, we found belonging in eachother. Our own family grown "Native Hub" as Reyna Ramierez would put it, a place where Native People come together to belong. (Ramierez, 2007) 
 
