@@ -56,7 +56,7 @@ From having the need to migrate for better economic opportunities, to taking a l
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
 
-## Subheader 2: Personal context and impact on family (4-8 words)
+## From The Reservation to a New City
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
