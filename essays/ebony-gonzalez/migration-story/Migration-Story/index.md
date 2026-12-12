@@ -93,7 +93,13 @@ So, we left our home, our family, and our People in hopes of better opportunitie
   caption="Picture of a butterfly sitting on a branch near the rio grande, Albuquerque New Mexico, 2026, photo taken by Ebony Gonzalez."
 %}
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+ The photo I have shared above is a photo of a butterfly sitting on the edge of a river just watchin it flow by. I found this butterfly once when I was walking in the Bosque, here in Albuquerque, with my three siblings. She is significant to me and my mother specifically becasue my mothers native name is butterfly and mine is little butterfly. We are always connected by this name. But I chose to use this butterfly as a symbol for our family migration story, due to the butterfly going on its own journey, enduring its own issues, but still finding beauty in it all and taking that beauty with her. 
+
+ Having to leave our extended family behind, along with my dad until he was able to join us, was hard. My mother did everything with her family, from celebrations and holiday's, to feast day's and other cultural day's. She longed for them every minuet. 
+
+ But after time passed, she and our small family adjusted, westarted to fall in love with Albuquerque. It was a new home, but will forever be home to me.
+
+ I followed my clan mothers guidance and strength, and it helped me to feel like I belonged.
 
 ## Subheader 4: 4-8 words Identity and Place in Society
 
