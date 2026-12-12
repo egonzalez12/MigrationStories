@@ -57,6 +57,7 @@ In the early 2000s, El Paso was a competitive town that paid very low wages.(Deb
 
 We lived in poverty even on our own reservation, supposid sovereign land. However, being “wards” of the federal government, there wasn’t much our tribe could do to help us. (Canby, 2009) Tribal programs are always limited in the ways they can help their People.
 
+And so, the ancestors had another clan journey in mind for us.
 
 ## From The Reservation to a New City
 
