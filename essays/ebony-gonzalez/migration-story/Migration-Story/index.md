@@ -147,8 +147,9 @@ start on the plantation.” New York Times Magazine, Aug 14, 2019
 Jojola , Ted. “Notes on Identity, Time, Space, and Place.” Essay. In American Indian Thought:
 Philosophical Essays. Black Well Publishing, 2004.
 
+M. Evelina Galang "Talk to me Milargros" Her Wild American Self, Coffee House Press, 1996.
+
 Ramirez, Reyna. “Native Hubs: Culture, Community, and Belonging in Silicon Valley and
 Beyond.” Duke University Press, 2007.
 
-Sonia Nazario, “Enrique’s Journey” The Los Angeles Times. Sept 29-Oct 7, 2002.
 
