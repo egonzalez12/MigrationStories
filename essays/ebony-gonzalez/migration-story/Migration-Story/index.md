@@ -51,7 +51,7 @@ The spiral is a symbol of the journey each traditional clan would take with the 
 
 From having the need to migrate for better economic opportunities, to taking a leap of faith and finding growth, to helping the next generation find their footing, my family’s migration story reminds us of how similar we are to other migrant stories.
 
-## Subheader 1
+## El Paso/ the Tigua Reservation in the Early 2000s
 
 In the early 2000s, El Paso was a competitive town that paid very low wages.(Deb’s oral history) An exploitation of El Paso’s people. According to author Matthew Desmond “in the United States, the richest 1 percent of Americans own 40 percent of the country’s wealth, while a larger share of working-age people live in poverty than in any other nation.” (Desmond, 2019)
 
