@@ -77,9 +77,10 @@ So, we left in search of better opportunities and economic stability. The challe
 
 Use a sentence or two to introduce the clip and explain why you chose it.
 
-At the time, my family experienced a push factor that motivated us to move to Albuquerque. The economy in the City of El Paso was tough. My mother worked a full time job to support our family of four, but it still wasn’t enough. We lived in poverty even on our own reservation, supposid sovereign land. However, being “wards” of the federal government, there wasn’t much our tribe could do to help us. (Canby, 2009) So my mother continued the hunt for jobs and found in Albuquerque New Mexico that could provide better stability for our family of four.
+At the time, my family experienced a push factor that motivated us to move to Albuquerque. The economy in the City of El Paso was tough. My mother worked a full time job to support our family of four, but it still wasn’t enough.So my mother continued the hunt for jobs and found one in Albuquerque New Mexico that could provide better stability for our family of four.
 
-So, we left our home, our family, and our People in hopes of better opportunities and economic stability. The challenges we faced were moving to a different place and not knowing what to expect. This new city was foreign to us. We had a hard time getting used to the weather, and hard time missing our family who where still back in El Paso. (Debs oral history)Like Carlos Bulosan, wished for his loved ones to be with him, we longed for the warmth of our family too. (Bulosan, 1942, 13)
+So, we left our home, our family, and our People in hopes of better opportunities and economic stability. The challenges we faced were moving to a different place and not knowing what to expect. This new city was foreign to us. We had a hard time getting used to the weather, and hard time missing our family who where still back in El Paso. (Debs oral history) Like Carlos Bulosan, wished for his loved ones to be with him, we longed for the warmth of our family too. (Bulosan, 1942, 13)
+
 
 
 
