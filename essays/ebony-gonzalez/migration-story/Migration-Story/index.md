@@ -114,7 +114,7 @@ Like in the story "Talk to me Milagros," I felt jealous of my cousins and other 
 However, with my mothers teachings and her taking us kids back to our reservation and our People, we got to know who our People are. We got to be a part of our culture and be involved in our feast day's like she did. Everytime we would return from El Paso, to our home in Albuquerque, we found belonging in eachother. Our own family grown "Native Hub" as Reyna Ramierez would put it, a place where Native People come together to belong. (Ramierez, 2007) 
 
 
-## Subheader 5: What this project taught me 
+## What this project taught me 
 
 In sharing this story, I learned my mothers perspective of this story. At the time I was too young to remember anything that happened at that time. Upon reflection, my mother and I realized that I am the exact age my mother was when we moved up here to Albuquerque. It is pretty special to eplore and tell this story during this time. I get to find my own strength, growth, and resilience in her story. The next generations to come get to do the same. 
 
